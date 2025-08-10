@@ -89,3 +89,15 @@ This layout has 100 px spacing between cards.
 
 - Vertical Guides at: 1180, 1280 px
 - Horizontal Guides at: 1720, 1820 px
+
+### 3. Snap card images into regions
+
+### 4. Print
+
+The print size should be: 123 x 177 mm.
+
+Probably need to adjust File → Page Setup... to set:
+
+* Paper size to A5.
+* Margins Left and Right: 8.5 mm
+* Margins Top and Bottom: 11 mm
